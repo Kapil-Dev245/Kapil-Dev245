@@ -53,4 +53,4 @@
 ## 📫 Connect With Me  
 - 📧 Email: **kapildevjangra21@gmail.com**  
 - 📍 Location: Pune, India  
-- 💼 LinkedIn: [Add your LinkedIn link here]  
+- 💼 LinkedIn: [linkedin.com/in/kapil-dev245]  
