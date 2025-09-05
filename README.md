@@ -1,16 +1,56 @@
-## Hi there 👋
+# 👋 Hi, I'm Kapil Dev  
+🚀 Full Stack Developer | MERN Stack | React | Node.js  
 
-<!--
-**Kapil-Dev245/Kapil-Dev245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💡 About Me  
+- Passionate about building responsive and scalable web applications.  
+- Skilled in **MERN Stack, React.js, Node.js, MongoDB**.  
+- Experience in developing **7+ live projects** including e-commerce, real estate, and salon websites.  
+- Strong problem-solving skills & eager to contribute to collaborative IT teams.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack  
+**Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Bootstrap, Angular  
+**Backend:** Node.js, Express.js  
+**Database:** MongoDB, MySQL  
+**Tools:** Git, GitHub, Deployment, Agile Development  
+
+---
+
+## 🌟 Projects  
+
+### 🔹 [Adya Realty](https://adyarealty.com/)  
+🏡 Real estate website with property listings and responsive UI.  
+
+### 🔹 [Wealth Waves](https://wealthwaves.co.in/)  
+💹 Finance & advisory website with modern design.  
+
+### 🔹 [HairDay](https://hairday.in/)  
+💇 Grooming and salon services website with responsive design.  
+
+### 🔹 [Podshot](https://podshot.in/)  
+🥤 Product website with optimized speed and mobile-first design.  
+
+### 🔹 [Sparkle Salon](https://sparklesalon.in/)  
+✨ Beauty & salon services with booking and service showcase.  
+
+### 🔹 [Studio7 Interiors](https://studio7interiors.co.in/)  
+🏠 Interior design portfolio website with modern UI.  
+
+### 🔹 [Satyam Online Shopping](https://satyam-online-shoping.onrender.com/)  
+🛒 Full-stack e-commerce platform with cart and checkout.  
+
+---
+
+## 📈 GitHub Stats  
+
+![Kapil's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kapil-Dev245&show_icons=true&theme=radical)  
+
+---
+
+## 📫 Connect With Me  
+- 📧 Email: **kapildevjangra21@gmail.com**  
+- 📍 Location: Pune, India  
+- 💼 LinkedIn: [Add your LinkedIn link here]  
